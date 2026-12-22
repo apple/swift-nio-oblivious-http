@@ -22,8 +22,8 @@ this project to provide out-of-box solutions compatible with swift-nio.
 
 ## Supported Swift Versions
 
-This library was introduced with support for Swift 5.8 or later. This library will
-support the latest stable Swift version and the two versions prior.
+This library was introduced with support for Swift 5.8 or later. The current release series
+requires Swift 6.2 or later.
 
 ## Getting Started
 
