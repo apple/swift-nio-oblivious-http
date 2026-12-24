@@ -48,7 +48,7 @@ dependencies: [
 
 To serialise binary HTTP messages use `BHTTPSerializer.serialize(message, buffer)`.
 
-To deserialise binary HTTP messages use `BHTTPParser`, adding received data with `append()`, then calling `completeBodyRecieved()`.  The read the message parts received call `nextMessage()`.
+To deserialise binary HTTP messages use `BHTTPParser`, adding received data with `append()`, then calling `completeBodyReceived()`.  To read the message parts received call `nextMessage()`.
 
 ### Oblivious Encapsulation
 
@@ -60,6 +60,6 @@ Other functionality exists to support streaming operations.
 
 ## Package Structure
 
-The package is split into 2 libraries.  The headline library `OblivousHTTP` provides the binary HTTP encoding
+The package is split into 2 libraries.  The headline library `ObliviousHTTP` provides the binary HTTP encoding
 required to implement Oblivious HTTP.  The second library `ObliviousX` provides the Oblivious encapsulation
 which can be applied to binary HTTP or other encodings of your choice.

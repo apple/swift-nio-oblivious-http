@@ -29,7 +29,7 @@ public struct ObliviousHTTPError: Error, Hashable {
     }
 
     /// Create a error indicating that parsing failed when parsing the field section due to unexpected data.
-    /// - Parameter reason: Description of the failure which occured.
+    /// - Parameter reason: Description of the failure which occurred.
     /// - Returns: An Error representing this failure.
     @inline(never)
     public static func invalidFieldSection(reason: String) -> ObliviousHTTPError {

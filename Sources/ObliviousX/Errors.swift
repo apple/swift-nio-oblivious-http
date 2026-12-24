@@ -12,7 +12,7 @@
 //
 //===----------------------------------------------------------------------===//
 
-/// An error occured when adding oblivious encapsulation.
+/// An error occurred when adding oblivious encapsulation.
 public struct ObliviousXError: Error, Hashable {
     private var backing: Backing
 
