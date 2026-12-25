@@ -17,7 +17,7 @@ import FoundationEssentials
 import Foundation
 #endif
 
-/// An error occured when adding oblivious encapsulation.
+/// An error occurred when adding oblivious encapsulation.
 public struct ObliviousDoHError: Error, Hashable {
     private var backing: Backing
 
